@@ -1,0 +1,68 @@
+    1  2026-11-25 23:27:54 cat /etc/os-release
+    2  2026-11-25 23:28:02 python3 --version
+    3  2026-11-25 23:28:09 iperf3 --version 
+    4  2026-11-25 23:28:26 getent hosts lab7-server
+    5  2026-11-25 23:39:05 ssh ivanka-tester@lab7-server
+    6  2026-11-25 23:39:57 iperf3 -c lab7-server
+    7  2026-11-25 23:43:04 iperf3 -c lab7-server -i 1
+    8  2026-11-26 22:24:15 cd lab7/
+    9  2026-11-26 22:24:22 vim parser.py 
+   10  2026-11-26 22:26:34 exit
+   11  2026-11-26 22:26:53 vim lab7/parser.py 
+   12  2026-11-26 22:27:39 vim lab7/iperf_client.py 
+   13  2026-11-26 22:28:28 cd ~/lab7
+   14  2026-11-26 22:28:33 python3 iperf_client.py
+   15  2026-11-26 22:32:37 vim parser.py 
+   16  2026-11-26 22:33:21 python3 iperf_client.py
+   17  2026-11-26 22:35:01 pytest
+   18  2026-11-26 22:35:08 pip install pytest paramiko
+   19  2026-11-26 22:35:37 python3 -m venv venv
+   20  2026-11-26 22:35:49 source venv/bin/activate
+   21  2026-11-26 22:36:02 pip install pytest paramiko
+   22  2026-11-26 22:36:35 pytest --version
+   23  2026-11-26 22:39:02 vim lab.conf
+   24  2026-11-26 22:43:22 vim conftest.py 
+   25  2026-11-26 22:48:04 pytest -v
+   26  2026-11-26 22:48:56 vim conftest.py 
+   27  2026-11-26 22:49:17 vim iperf_test.py
+   28  2026-11-26 22:49:39 cat iperf_test.py 
+   29  2026-11-26 22:49:43 pytest -v
+   30  2026-11-26 22:52:10 vim conftest.py 
+   31  2026-11-26 22:56:52 vim iperf_test.py 
+   32  2026-11-26 22:57:11 pytest -v
+   33  2026-11-26 22:59:30 vim conftest.py 
+   34  2026-11-26 23:09:30 pytest -v
+   35  2026-11-26 23:36:59 vim iperf_test.py 
+   36  2026-11-26 23:37:20 pytest -v
+   37  2026-11-26 23:40:22 vim iperf_test.py 
+   38  2026-11-26 23:41:34 cd ..
+   39  2026-11-26 23:41:44 mkdir lab7_before_fix
+   40  2026-11-26 23:41:56 pytest -v 
+   41  2026-11-26 23:43:50 cd lab7
+   42  2026-11-26 23:43:52 cp iperf_test.py ~/lab7_before_fix/
+   43  2026-11-26 23:44:11 cd ~/lab7_before_fix/
+   44  2026-11-26 23:44:23 cat parser.py 
+   45  2026-11-26 23:44:48 cp ~/lab7/iperf_test.py .
+   46  2026-11-26 23:44:51 pytest -v
+   47  2026-11-26 23:45:44 pytest iperf_test.py::TestSuite::test_parser_units -v
+   48  2026-11-26 23:48:42 cd ~/lab7
+   49  2026-11-26 23:48:46 pytest -v
+   50  2026-11-26 23:50:39 printf '[pytest]\naddopts = --tb=short\n' > pytest.ini
+   51  2026-11-26 23:50:45 cat pytest.ini
+   52  2026-11-26 23:50:51 pytest -v
+   53  2026-11-27 00:07:31 vim parser.py
+   54  2026-11-27 00:09:09 vim iperf_test.py
+   55  2026-11-27 00:09:33 cat parser.py 
+   56  2026-11-27 00:11:23 python3 iperf_client.py
+   57  2026-11-27 00:13:03 pytest -v
+   58  2026-11-27 00:13:50 cd ~/lab7_before_fix
+   59  2026-11-27 00:13:55 cp ~/lab7/iperf_test.py .
+   60  2026-11-27 00:14:04 pytest iperf_test.py::TestSuite::test_parser_units -v
+   61  2026-11-27 00:14:30 cd ~/lab7
+   62  2026-11-27 00:18:27 history -a
+   63  2026-11-27 00:18:31 cp ~/.bash_history ~/.bash_history.full
+   64  2026-11-27 00:18:38 history | awk '$2" "$3 >= "2026-11-25 23:27:41"' | sed 's/^ *[0-9]* *//' | nl -w5 -s'  ' > ~/lab7_history.txt
+   65  2026-11-27 00:18:44 wc -l ~/lab7_history.txt
+   66  2026-11-27 00:18:49 head -5 ~/lab7_history.txt
+   67  2026-11-27 00:18:56 tail -5 ~/lab7_history.txt
+   68  2026-11-27 00:20:17 history | awk '$1 ~ /^[0-9]+$/ && $2" "$3 >= "2026-11-25 23:27:41"' | sed 's/^ *[0-9]* *//' | nl -w5 -s'  ' > ~/lab7_history.txt

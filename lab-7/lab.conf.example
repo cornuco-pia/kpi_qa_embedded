@@ -1,0 +1,4 @@
+[server]
+host = lab7-server
+user = ivanka-tester
+password = your_password_here
